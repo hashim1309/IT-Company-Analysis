@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-11-23",
+ "oppdatert": "2026-11-30",
  "siste_aar": 2025,
  "kilde": "Brønnøysundregistrene (Enhetsregisteret og Regnskapsregisteret)",
  "merknader": [
@@ -1210,28 +1210,13 @@
      "stiftet": "1998-10-01",
      "naeringskode": "69.201",
      "regnskapsaar": [
-      "2023",
       "2024",
-      "2025"
+      "2025",
+      "2026"
      ]
     }
    ],
    "aar": {
-    "2023": {
-     "inntekt": 2651355,
-     "lonn": 1673627,
-     "driftsresultat": 290672,
-     "aarsresultat": 125635,
-     "egenkapital": 153073,
-     "eiendeler": 1154154,
-     "margin": 0.1096,
-     "vekst": null,
-     "lonnsandel": 0.6312,
-     "ek_andel": 0.1326,
-     "orgnr": [
-      "980211282"
-     ]
-    },
     "2024": {
      "inntekt": 3256967,
      "lonn": 1852158,
@@ -1240,7 +1225,7 @@
      "egenkapital": 150761,
      "eiendeler": 1356621,
      "margin": 0.1271,
-     "vekst": 0.2284,
+     "vekst": null,
      "lonnsandel": 0.5687,
      "ek_andel": 0.1111,
      "orgnr": [
