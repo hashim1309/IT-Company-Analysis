@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-11-30",
+ "oppdatert": "2026-12-07",
  "siste_aar": 2025,
  "kilde": "Brønnøysundregistrene (Enhetsregisteret og Regnskapsregisteret)",
  "merknader": [
@@ -16,13 +16,13 @@
  ],
  "marked": {
   "2023": {
-   "antall_selskaper": 97,
-   "inntekt": 1991890437,
-   "lonn": 982970400,
-   "driftsresultat": 525885282,
-   "margin": 0.264,
-   "lonnsandel": 0.4935,
-   "med_overskudd": 76,
+   "antall_selskaper": 95,
+   "inntekt": 1988625344,
+   "lonn": 981542745,
+   "driftsresultat": 525754219,
+   "margin": 0.2644,
+   "lonnsandel": 0.4936,
+   "med_overskudd": 74,
    "median_margin": 0.0545,
    "vekst_like_mot_like": null,
    "antall_i_vekst": 0
@@ -36,8 +36,8 @@
    "lonnsandel": 0.5914,
    "med_overskudd": 83,
    "median_margin": 0.0493,
-   "vekst_like_mot_like": -0.9806,
-   "antall_i_vekst": 114
+   "vekst_like_mot_like": -0.9823,
+   "antall_i_vekst": 112
   },
   "2025": {
    "antall_selskaper": 105,
@@ -1429,28 +1429,13 @@
      "stiftet": "2007-11-26",
      "naeringskode": "62.200",
      "regnskapsaar": [
-      "2023",
       "2024",
-      "2025"
+      "2025",
+      "2026"
      ]
     }
    ],
    "aar": {
-    "2023": {
-     "inntekt": 3234841,
-     "lonn": 1403431,
-     "driftsresultat": 128884,
-     "aarsresultat": 97401,
-     "egenkapital": 211685,
-     "eiendeler": 1103585,
-     "margin": 0.0398,
-     "vekst": null,
-     "lonnsandel": 0.4338,
-     "ek_andel": 0.1918,
-     "orgnr": [
-      "992037601"
-     ]
-    },
     "2024": {
      "inntekt": 3294531,
      "lonn": 1395342,
@@ -1459,7 +1444,7 @@
      "egenkapital": 266216,
      "eiendeler": 1327110,
      "margin": 0.0957,
-     "vekst": 0.0185,
+     "vekst": null,
      "lonnsandel": 0.4235,
      "ek_andel": 0.2006,
      "orgnr": [
@@ -7452,7 +7437,7 @@
    "enheter": [
     {
      "orgnr": "921974248",
-     "navn": "LTIMINDTREE NORGE AS",
+     "navn": "LTM NORGE AS",
      "kommune": "BÆRUM",
      "ansatte": 25,
      "stiftet": "2018-11-20",
@@ -9657,28 +9642,13 @@
      "stiftet": "2021-05-20",
      "naeringskode": "62.200",
      "regnskapsaar": [
-      "2023",
       "2024",
-      "2025"
+      "2025",
+      "2026"
      ]
     }
    ],
    "aar": {
-    "2023": {
-     "inntekt": 30252,
-     "lonn": 24224,
-     "driftsresultat": 2179,
-     "aarsresultat": 2074,
-     "egenkapital": 4208,
-     "eiendeler": 13024,
-     "margin": 0.072,
-     "vekst": null,
-     "lonnsandel": 0.8007,
-     "ek_andel": 0.3231,
-     "orgnr": [
-      "927211769"
-     ]
-    },
     "2024": {
      "inntekt": 38231,
      "lonn": 31475,
@@ -9687,7 +9657,7 @@
      "egenkapital": 6681,
      "eiendeler": 14835,
      "margin": 0.0688,
-     "vekst": 0.2637,
+     "vekst": null,
      "lonnsandel": 0.8233,
      "ek_andel": 0.4504,
      "orgnr": [
