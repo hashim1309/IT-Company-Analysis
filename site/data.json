@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-07",
+ "oppdatert": "2026-12-14",
  "siste_aar": 2025,
  "kilde": "Brønnøysundregistrene (Enhetsregisteret og Regnskapsregisteret)",
  "merknader": [
@@ -1054,28 +1054,13 @@
      "stiftet": "1996-03-28",
      "naeringskode": "69.201",
      "regnskapsaar": [
-      "2023",
       "2024",
-      "2025"
+      "2025",
+      "2026"
      ]
     }
    ],
    "aar": {
-    "2023": {
-     "inntekt": 3688843,
-     "lonn": 1840997,
-     "driftsresultat": 134682,
-     "aarsresultat": 109752,
-     "egenkapital": 164813,
-     "eiendeler": 1793668,
-     "margin": 0.0365,
-     "vekst": null,
-     "lonnsandel": 0.4991,
-     "ek_andel": 0.0919,
-     "orgnr": [
-      "976389387"
-     ]
-    },
     "2024": {
      "inntekt": 4084958,
      "lonn": 1962723,
@@ -1084,7 +1069,7 @@
      "egenkapital": 154169,
      "eiendeler": 2007277,
      "margin": 0.0176,
-     "vekst": 0.1074,
+     "vekst": null,
      "lonnsandel": 0.4805,
      "ek_andel": 0.0768,
      "orgnr": [
@@ -3945,6 +3930,84 @@
    "avvikende_regnskapsaar": false,
    "vekst_ikke_sammenlignbar": false,
    "markedsandel": 0.0001
+  },
+  {
+   "navn": "BearingPoint",
+   "kategori": "Rådgivningshus",
+   "verifisert": true,
+   "merknad": "Ledelses- og teknologirådgivning",
+   "i_bransjetall": false,
+   "ansatte": 145,
+   "kommune": "OSLO",
+   "enheter": [
+    {
+     "orgnr": "984145047",
+     "navn": "BEARINGPOINT NORWAY AS",
+     "kommune": "OSLO",
+     "ansatte": 145,
+     "stiftet": "2002-01-08",
+     "naeringskode": "70.200",
+     "regnskapsaar": [
+      "2023",
+      "2024",
+      "2025"
+     ]
+    }
+   ],
+   "aar": {
+    "2023": {
+     "inntekt": 271410,
+     "lonn": 180845,
+     "driftsresultat": 24529,
+     "aarsresultat": 18930,
+     "egenkapital": 51984,
+     "eiendeler": 159829,
+     "margin": 0.0904,
+     "vekst": null,
+     "lonnsandel": 0.6663,
+     "ek_andel": 0.3252,
+     "orgnr": [
+      "984145047"
+     ]
+    },
+    "2024": {
+     "inntekt": 245343,
+     "lonn": 161850,
+     "driftsresultat": 7495,
+     "aarsresultat": 5017,
+     "egenkapital": 52501,
+     "eiendeler": 140992,
+     "margin": 0.0306,
+     "vekst": -0.096,
+     "lonnsandel": 0.6597,
+     "ek_andel": 0.3724,
+     "orgnr": [
+      "984145047"
+     ]
+    },
+    "2025": {
+     "inntekt": 253335,
+     "lonn": 185885,
+     "driftsresultat": -2859,
+     "aarsresultat": -2163,
+     "egenkapital": 50338,
+     "eiendeler": 146602,
+     "margin": -0.0113,
+     "vekst": 0.0326,
+     "lonnsandel": 0.7337,
+     "ek_andel": 0.3434,
+     "orgnr": [
+      "984145047"
+     ]
+    }
+   },
+   "lonnskost_per_ansatt": 1282,
+   "inntekt_per_ansatt": 1747,
+   "resultat_per_ansatt": -20,
+   "ansatttall_usikkert": false,
+   "avvikende_regnskapsaar": false,
+   "vekst_ikke_sammenlignbar": false,
+   "markedsandel": null
   },
   {
    "navn": "Noa Ignite",
@@ -10089,7 +10152,7 @@
    "enheter": [
     {
      "orgnr": "823130562",
-     "navn": "ERPKONSULT AS",
+     "navn": "ELVENITE AS",
      "kommune": "OSLO",
      "ansatte": 20,
      "stiftet": "2019-06-27",
@@ -10644,69 +10707,6 @@
     }
    ],
    "aar": {},
-   "lonnskost_per_ansatt": null,
-   "inntekt_per_ansatt": null,
-   "resultat_per_ansatt": null,
-   "ansatttall_usikkert": true,
-   "avvikende_regnskapsaar": false,
-   "vekst_ikke_sammenlignbar": false,
-   "markedsandel": null
-  },
-  {
-   "navn": "BearingPoint",
-   "kategori": "Rådgivningshus",
-   "verifisert": true,
-   "merknad": "Ledelses- og teknologirådgivning",
-   "i_bransjetall": false,
-   "ansatte": 145,
-   "kommune": "OSLO",
-   "enheter": [
-    {
-     "orgnr": "984145047",
-     "navn": "BEARINGPOINT NORWAY AS",
-     "kommune": "OSLO",
-     "ansatte": 145,
-     "stiftet": "2002-01-08",
-     "naeringskode": "70.200",
-     "regnskapsaar": [
-      "2022",
-      "2023",
-      "2024"
-     ]
-    }
-   ],
-   "aar": {
-    "2023": {
-     "inntekt": 271410,
-     "lonn": 180845,
-     "driftsresultat": 24529,
-     "aarsresultat": 18930,
-     "egenkapital": 51984,
-     "eiendeler": 159829,
-     "margin": 0.0904,
-     "vekst": 0.0309,
-     "lonnsandel": 0.6663,
-     "ek_andel": 0.3252,
-     "orgnr": [
-      "984145047"
-     ]
-    },
-    "2024": {
-     "inntekt": 245343,
-     "lonn": 161850,
-     "driftsresultat": 7495,
-     "aarsresultat": 5017,
-     "egenkapital": 52501,
-     "eiendeler": 140992,
-     "margin": 0.0306,
-     "vekst": -0.096,
-     "lonnsandel": 0.6597,
-     "ek_andel": 0.3724,
-     "orgnr": [
-      "984145047"
-     ]
-    }
-   },
    "lonnskost_per_ansatt": null,
    "inntekt_per_ansatt": null,
    "resultat_per_ansatt": null,
